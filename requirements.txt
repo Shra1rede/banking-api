@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]>=2,<3
+asyncmy
+aiosqlite
+pydantic>=2
+pydantic-settings
+python-dotenv
+pytest
+httpx
+cryptography
